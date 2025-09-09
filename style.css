@@ -1,0 +1,29 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body {
+    background-color: darkslategrey;
+}
+
+.portfolio{
+    background: lightcyan;
+    width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 20px 20px 20px;
+    
+}
+
+.pics {
+    width: 200x;
+    height: 200px;
+    border-radius: 50%;
+}
+
+ul {
+    list-style: none;
+}
